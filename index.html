@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free GEO Template | Toggle Solutions</title>
+<meta name="description" content="Check whether ChatGPT recommends your business or your competitors. A free template from Toggle Solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================================
+   GEO lead magnet: the five-question ChatGPT answer test. A4 portrait, 3 pages,
+   printed to PDF with headless Chrome. Method from
+   playbooks/pricing-objections.md. Toggle identity, light theme only.
+   ========================================================================= */
+:root{
+  --paper:#F4F8FD;--paper-lift:#FFFFFF;--paper-deep:#E6EFFA;
+  --ink:#0E1B33;--ink-2:#4A5A75;--ink-3:#8794AC;
+  --line:#D5E2F0;--line-soft:#E7EFF9;
+  --accent:#2A6BE0;--accent-deep:#1B4CB0;--accent-wash:#E3EDFC;
+  --aqua:#8CE0EC;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:var(--paper-deep);color:var(--ink);font-family:var(--sans);font-size:10.5pt;line-height:1.5;-webkit-font-smoothing:antialiased}
+.page{width:210mm;height:297mm;margin:0 auto 24px;background:var(--paper);padding:14mm 16mm 18mm;position:relative;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+@media screen{body{padding:24px 0}.page{box-shadow:0 10px 40px -20px rgba(14,27,51,.3)}}
+@media print{body{background:var(--paper)}.page{margin:0}}
+@media screen and (max-width:820px){.page{width:auto;height:auto;margin:0 16px 16px;padding:28px 20px 60px}}
+
+.mono{font-family:var(--mono);font-size:7.5pt;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3)}
+.mono.accent{color:var(--accent);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8mm}
+.mark{height:15px}
+.mark svg{height:100%;width:auto;display:block;fill:var(--ink)}
+.foot{position:absolute;left:16mm;right:16mm;bottom:7mm;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:3mm}
+
+h1,h2,h3{margin:0;font-weight:400}
+h1{font-family:var(--serif);font-size:46pt;line-height:.95;letter-spacing:-.03em;margin:4mm 0 0}
+h1 em,h2 em{font-style:italic;color:var(--accent)}
+h2{font-family:var(--serif);font-size:28pt;line-height:1;letter-spacing:-.02em;margin:0 0 3mm}
+h3{font-family:var(--sans);font-weight:600;font-size:11.5pt;margin:6mm 0 2mm}
+p{margin:0 0 3mm;color:var(--ink-2)}
+b{color:var(--ink);font-weight:600}
+.lede{font-size:12.5pt;line-height:1.5;color:var(--ink-2);margin-top:5mm}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:7mm 0 2mm}
+.stat{background:var(--ink);border-radius:12px;padding:4.5mm 5mm}
+.stat .big{font-family:var(--serif);font-size:34pt;line-height:1;color:var(--aqua)}
+.stat p{margin:1.5mm 0 0;font-size:9pt;line-height:1.35;color:#C9D6EA}
+
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 3.5mm 12mm;color:var(--ink-2);font-size:10pt}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-.5mm;width:7.5mm;height:7.5mm;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--mono);font-size:8.5pt;font-weight:700;display:flex;align-items:center;justify-content:center}
+.card{background:var(--paper-lift);border:1px solid var(--line);border-radius:12px;padding:5mm 6mm}
+.note{background:var(--accent-wash);border-radius:10px;padding:3.5mm 4.5mm;font-size:9.4pt;color:var(--ink-2)}
+
+/* question builder */
+.q{display:grid;grid-template-columns:9mm 1fr;gap:0 3mm;align-items:start;padding:2.4mm 0;border-bottom:1px solid var(--line-soft)}
+.q:last-child{border-bottom:0}
+.q .n{font-family:var(--mono);font-size:8pt;font-weight:700;color:var(--accent);padding-top:.6mm}
+.q .pattern{font-size:9.6pt;color:var(--ink)}
+.q .pattern i{font-style:normal;color:var(--accent-deep);background:var(--accent-wash);padding:0 1.2mm;border-radius:3px}
+.q .write{grid-column:2;margin-top:2.2mm;height:6mm;border-bottom:1px dashed var(--ink-3)}
+
+/* score sheet */
+table{width:100%;border-collapse:collapse;background:var(--paper-lift);border:1px solid var(--line);font-size:8.6pt}
+th{font-family:var(--mono);font-size:6.6pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);text-align:center;padding:2mm 1.5mm;background:var(--paper-deep);border-bottom:1px solid var(--line);border-right:1px solid var(--line-soft);line-height:1.3}
+th:first-child{text-align:left}
+td{border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);height:11.5mm;text-align:center;color:var(--ink-3);font-family:var(--mono);font-size:7pt}
+td:first-child{text-align:left;color:var(--accent);font-weight:700;padding-left:3mm;width:10mm}
+td.box::after{content:"/3"}
+tr.total td{background:var(--paper-deep);color:var(--ink);font-weight:700;height:9mm}
+tr.total td:first-child{color:var(--ink)}
+.formula{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:4mm}
+.formula .card{padding:3.5mm 4mm}
+.formula .card p{margin:1mm 0 0;font-size:8.8pt}
+.fill{display:inline-block;min-width:16mm;border-bottom:1px solid var(--ink-3);margin:0 1mm}
+
+.read{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:5mm}
+.read .card p{margin:1mm 0 0;font-size:9pt}
+.read .card h4{margin:0;font-size:10pt;font-weight:600}
+
+/* score guide */
+table.guide{font-size:8.6pt;margin-top:4mm}
+table.guide th{font-size:6.8pt;padding:2.2mm 2.5mm;text-align:left}
+table.guide td{height:auto;text-align:left;vertical-align:top;font-family:var(--sans);font-size:8.6pt;line-height:1.4;color:var(--ink-2);padding:2.3mm 2.5mm;width:auto}
+table.guide td:first-child{width:30mm;color:var(--ink);font-weight:600;padding-left:3mm}
+table.guide td:first-child .mono{display:block;margin-top:1mm;font-weight:500;letter-spacing:.08em}
+table.guide td.you{width:17mm;font-family:var(--serif);font-size:15pt;color:var(--ink-3);text-align:center;vertical-align:middle;white-space:nowrap}
+table.guide td b{display:block;color:var(--ink);font-weight:600;margin-bottom:.6mm}
+table.guide td.gap{background:var(--accent-wash);color:var(--ink)}
+.p3 .read .card{padding:3.5mm 5mm}
+.p3 .cta{margin-top:4mm;padding:5mm 6mm}
+.p3 h3{margin-top:5mm!important}
+table.guide .band{color:var(--accent)}
+/* simple result rows */
+.if{display:grid;grid-template-columns:34mm 1fr;gap:0 5mm;align-items:center;background:var(--paper-lift);border:1px solid var(--line);border-radius:10px;padding:2.6mm 4mm;margin-bottom:2mm}
+.if .sc{font-family:var(--mono);font-size:8pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.if .sc big{display:block;font-family:var(--serif);font-size:19pt;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);line-height:1.05}
+.if p{margin:0;font-size:10.5pt;line-height:1.4;color:var(--ink)}
+.if.good{background:var(--accent-wash)}
+.p3 h3{font-size:12pt;margin:5mm 0 2.5mm!important}
+.cta{background:var(--ink);color:var(--paper);border-radius:14px;padding:6mm 7mm;margin-top:5mm}
+.cta h3{color:var(--paper);margin:0 0 2mm;font-family:var(--serif);font-weight:400;font-size:20pt;line-height:1.05}
+.cta h3 em{color:var(--aqua);font-style:italic}
+.cta p{color:#C9D6EA;margin:0 0 3mm;font-size:9.8pt}
+.cta .contact{display:flex;gap:10mm;font-size:10.5pt;font-weight:600;color:var(--paper)}
+.cta .contact span{display:block}
+.cta .contact .mono{color:#9FB0CC;margin-bottom:1mm}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="wm" viewBox="0 0 1432 392"><path d="M1166.39 1.57487C1166.39 2.43389 1157.45 54.1188 1146.44 116.398C1135.43 178.678 1126.5 232.081 1126.5 234.944C1126.5 238.667 1127.77 241.244 1130.64 243.964C1134.47 247.4 1136.07 247.686 1147.4 247.686C1154.42 247.686 1160 247.973 1160 248.545C1160 249.261 1152.82 290.351 1151.23 298.799C1150.43 302.807 1149.63 303.523 1142.77 304.812C1120.27 309.107 1090.59 307.818 1072.88 301.948C1061.55 298.083 1049.75 288.347 1044.96 278.898C1041.61 272.169 1041.13 269.162 1041.29 254.129C1041.29 239.239 1044.16 221.486 1062.35 119.119C1074 54.4051 1083.41 1.00218 1083.41 0.715838C1083.41 0.286342 1102.08 0 1124.9 0C1154.26 0 1166.39 0.429496 1166.39 1.57487Z"/>
+<path d="M140.413 21.6189C140.413 22.9074 133.871 60.8478 131.637 72.5879L130.68 77.3125H155.571C171.527 77.3125 180.303 77.8852 180.303 78.7442C180.303 80.6054 172.485 125.418 171.527 129.856C170.73 133.006 170.091 133.149 145.678 133.436L120.787 133.865L111.533 186.123C101.321 243.821 101.002 246.971 104.672 248.259C106.108 248.689 116.798 249.118 128.606 249.118C148.391 249.118 150.146 249.261 149.349 251.552C148.87 252.984 146.636 265.583 144.243 279.614L139.775 305.241L100.523 304.669C66.058 304.096 60.1543 303.666 50.8998 300.946C30.7951 295.076 20.7428 285.054 17.7113 268.017C15.7965 256.849 16.4348 250.693 27.7636 187.411C32.7099 160.209 36.6989 136.872 36.6989 135.44C36.6989 133.436 34.3055 133.149 18.3495 133.149C6.86114 133.149 0 132.577 0 131.718C0 129.856 7.81846 85.0438 8.93536 80.4623C9.57368 77.4557 10.2118 77.3125 28.5613 77.3125H47.3895L51.0594 56.839C52.974 45.6716 55.2078 32.7862 56.1653 28.2047L57.7609 20.044H99.087C127.01 20.044 140.413 20.4735 140.413 21.6189Z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M644.145 113.964C646.698 121.409 647.177 121.839 651.644 121.409L656.59 120.98L660.42 99.0745L664.09 77.3125H746.742L745.944 80.4623C745.475 82.2857 737.196 129.18 727.258 185.472L727.255 185.487L726.637 188.986C716.585 246.827 707.49 297.367 706.692 301.376C696.321 347.19 666.643 375.109 614.945 387.565C600.585 391.001 596.596 391.287 568.832 391.43C535.803 391.43 524.475 389.856 504.53 382.697C476.287 372.675 457.619 354.779 450.758 331.155C449.481 326.717 448.364 321.42 448.364 319.702V316.409H530.697L533.57 322.135C538.995 333.16 551.44 338.457 572.023 338.457C594.841 338.457 609.042 331.298 618.136 315.12C622.923 306.816 624.678 300.517 628.827 277.036C632.656 254.988 632.656 254.845 628.029 254.845C625.157 254.845 622.764 256.993 617.658 264.008C598.032 291.21 566.599 302.521 529.421 295.649C488.414 288.061 463.363 258.711 459.693 213.612C456.023 167.654 470.862 127.136 501.657 99.3609C512.029 90.0547 517.294 86.6186 528.145 81.894C552.078 71.5856 578.246 69.5813 600.585 76.1671C621.009 82.1803 638.241 97.2133 644.145 113.964ZM546.813 171.09C552.078 155.627 566.598 141.596 582.235 137.015C586.224 135.726 593.564 134.724 598.51 134.724C624.519 134.438 641.911 149.041 644.145 173.094C646.538 198.865 632.656 223.204 610.318 232.081C599.308 236.519 579.842 236.662 569.63 232.367C560.535 228.644 553.355 222.202 548.568 213.611C545.377 207.885 544.898 204.592 544.898 191.849C544.898 183.545 545.855 174.239 546.813 171.09Z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M936.619 113.535C939.172 120.121 940.129 120.98 944.437 121.409C947.15 121.696 949.384 121.409 949.384 120.693C949.384 118.975 955.606 84.3279 956.564 80.4623L957.361 77.3125H998.049C1022.14 77.3125 1038.74 77.8852 1038.74 78.6011C1038.74 83.612 999.805 300.803 997.252 309.966C981.934 364.944 930.077 394.294 852.849 391.86C824.448 390.858 808.013 387.565 788.866 379.261C762.06 367.521 746.423 348.622 741.317 321.706L740.2 316.409H823.331L825.086 320.417C827.16 325.142 833.862 331.728 839.447 334.448C846.946 337.884 863.859 339.459 875.347 337.884C902.154 334.019 913.004 321.276 919.865 285.913L920.913 280.423C924.752 260.328 925.594 255.922 923.993 255.023C923.544 254.771 922.904 254.794 922.084 254.823C921.792 254.834 921.478 254.845 921.141 254.845C917.471 254.845 915.876 256.277 911.887 262.29C909.334 266.299 903.111 273.171 898.165 277.609C861.785 310.539 794.61 301.805 767.485 260.715C749.454 233.369 746.582 189.416 760.464 150.044C770.198 122.555 788.547 99.7904 812.64 85.7596C833.383 73.5901 864.816 69.1518 889.548 74.7354C910.451 79.46 929.439 95.0658 936.619 113.535ZM853.807 149.614C830.99 171.805 830.83 211.607 853.169 227.213C862.423 233.655 869.125 235.517 882.368 235.517C902.632 235.373 918.908 226.64 928.321 210.891C934.863 199.724 936.778 192.565 936.778 178.821C936.778 163.358 933.427 154.482 924.013 146.035C912.206 135.44 893.697 131.717 876.784 136.585C866.412 139.592 860.987 142.598 853.807 149.614Z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1352.75 76.883C1402.69 89.7684 1431.42 126.563 1431.26 177.246C1431.1 184.977 1430.3 194.999 1429.18 199.724L1427.11 208.314L1341.26 208.744L1255.26 209.03L1256.38 218.05C1257.65 228.931 1263.72 240.814 1270.74 245.539C1288.61 257.708 1324.99 254.272 1336.64 239.239L1341.1 233.512L1381.47 233.369C1406.52 233.369 1421.68 233.942 1421.68 234.801C1421.68 235.517 1419.93 240.385 1417.85 245.396C1401.1 285.197 1356.26 309.107 1298.34 309.25C1233.4 309.25 1190.32 279.327 1179.15 226.211C1176.92 215.759 1176.92 188.7 1179.31 176.53C1187.13 133.579 1212.82 101.508 1253.03 84.3279C1278.56 73.4469 1301.53 70.5835 1336 73.8764C1340.47 74.3059 1348.12 75.5944 1352.75 76.883ZM1263.08 161.354C1269.14 143.601 1284.14 129.999 1301.53 125.991C1311.59 123.843 1325.79 125.561 1333.92 129.999C1342.38 134.581 1349.08 145.319 1350.68 157.059L1351.79 164.647H1261.96L1263.08 161.354Z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M345.927 75.3081C409.751 87.0481 448.364 137.301 440.706 199.008C439.588 207.598 437.195 219.052 435.44 224.349C420.441 267.873 379.594 299.944 328.854 307.818C314.653 310.109 285.134 309.823 271.731 307.246C222.746 298.083 187.962 267.587 177.91 224.922C174.878 211.894 174.878 185.407 177.75 171.519C188.281 121.982 231.043 83.7552 286.411 74.5923C299.814 72.4447 332.364 72.731 345.927 75.3081ZM297.42 137.158C281.624 142.169 269.976 153.766 262.955 171.376C258.328 182.973 257.211 207.026 260.721 217.907C266.944 237.092 281.305 247.686 301.409 247.686C315.929 247.686 325.503 244.393 335.555 236.232C350.873 223.777 358.053 207.026 357.894 184.691C357.894 161.64 350.714 147.323 335.715 139.449C325.982 134.295 309.387 133.292 297.42 137.158Z"/></symbol></svg>
+
+<style>.dl{display:flex;justify-content:center;margin:0 16px 20px}.dl a{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--accent);padding:14px 26px;border-radius:999px;text-decoration:none}@media print{.dl{display:none}}</style>
+<div class="dl"><a href="toggle-geo-template.pdf" download>Download the PDF</a></div>
+<!-- ================= PAGE 1 · WHY AND HOW ================= -->
+<section class="page">
+  <div class="top"><span class="mark"><svg viewBox="0 0 1432 392" role="img" aria-label="Toggle Solutions"><use href="#wm"/></svg></span><span class="mono accent">Free template · AI answer test</span></div>
+  <span class="mono">Generative engine optimization (GEO)</span>
+  <h1>Does ChatGPT know your <em>business exists?</em></h1>
+  <p class="lede">Your customers now ask ChatGPT which business to choose. This test shows how often ChatGPT names your brand, and how often it names a competitor instead. It takes under an hour, and you can run it yourself.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="big">5</div><p>buying questions your customers ask</p></div>
+    <div class="stat"><div class="big">3</div><p>runs of every question in ChatGPT</p></div>
+    <div class="stat"><div class="big">15</div><p>answers to score, one mark each</p></div>
+  </div>
+
+  <h3>How to run the test</h3>
+  <ol class="steps">
+    <li><b>Write your five buying questions on page 2.</b> Use the questions a customer asks right before they pay. Write them the way a customer would say them, and leave your brand name out.</li>
+    <li><b>Open a private or incognito window and stay logged out of ChatGPT.</b> ChatGPT remembers your past chats and tailors its answers to you. A logged-out window shows you what a new customer sees.</li>
+    <li><b>Ask ChatGPT each question three times.</b> Start a new chat for every run. The answer changes from one run to the next, so one answer tells you very little and three give you a pattern.</li>
+    <li><b>Score every answer on page 2.</b> For each question, count how many of the three runs named your brand, linked to your website, and named your biggest competitor.</li>
+    <li><b>Add up your totals and read your result on page 3.</b> You end with three numbers you can track every month.</li>
+  </ol>
+
+  <div class="note"><b>Type each question the same way every time.</b> Copy and paste it from page 2, so a change in wording does not change your result. Save a screenshot of every answer that names you or a competitor.</div>
+  <div class="foot"><span class="mono">toggle.solutions</span><span class="mono">01 / 03</span></div>
+</section>
+
+<!-- ================= PAGE 2 · QUESTIONS AND SCORE SHEET ================= -->
+<section class="page">
+  <div class="top"><span class="mark"><svg viewBox="0 0 1432 392" aria-hidden="true"><use href="#wm"/></svg></span><span class="mono accent">Steps 1 to 4 · Write, run and score</span></div>
+  <h2>Write your <em>buying questions</em></h2>
+  <p>Fill in the highlighted words with your own product or service, city, customer and price. Then write the finished question on the line, the way your customer would type it.</p>
+  <div class="card" style="padding:2mm 6mm">
+    <div class="q"><span class="n">Q1</span><span class="pattern">What is the best <i>product or service</i> in <i>city</i>?</span><span class="write"></span></div>
+    <div class="q"><span class="n">Q2</span><span class="pattern">Which <i>product or service</i> should I choose for <i>specific need or type of customer</i>?</span><span class="write"></span></div>
+    <div class="q"><span class="n">Q3</span><span class="pattern">What is a good <i>product or service</i> under <i>price</i>?</span><span class="write"></span></div>
+    <div class="q"><span class="n">Q4</span><span class="pattern">What are some alternatives to <i>your biggest competitor</i>?</span><span class="write"></span></div>
+    <div class="q"><span class="n">Q5</span><span class="pattern">Which <i>category</i> business in <i>city</i> has the best reviews?</span><span class="write"></span></div>
+  </div>
+
+  <h2 style="margin-top:8mm">Your <em>score sheet</em></h2>
+  <p>For each question, write how many of the three runs did each thing. Only count a link to your website when the same answer also named your brand.</p>
+  <table>
+    <tr><th>Q</th><th>Named<br>your brand</th><th>Linked to<br>your website</th><th>Named your<br>competitor</th></tr>
+    <tr><td>Q1</td><td class="box"></td><td class="box"></td><td class="box"></td></tr>
+    <tr><td>Q2</td><td class="box"></td><td class="box"></td><td class="box"></td></tr>
+    <tr><td>Q3</td><td class="box"></td><td class="box"></td><td class="box"></td></tr>
+    <tr><td>Q4</td><td class="box"></td><td class="box"></td><td class="box"></td></tr>
+    <tr><td>Q5</td><td class="box"></td><td class="box"></td><td class="box"></td></tr>
+    <tr class="total"><td>Total</td><td>/15</td><td>/15</td><td>/15</td></tr>
+  </table>
+  <div class="foot"><span class="mono">toggle.solutions</span><span class="mono">02 / 03</span></div>
+</section>
+
+<!-- ================= PAGE 3 · READ YOUR RESULT ================= -->
+<section class="page p3">
+  <div class="top"><span class="mark"><svg viewBox="0 0 1432 392" aria-hidden="true"><use href="#wm"/></svg></span><span class="mono accent">Step 5 · Read your result</span></div>
+  <h2>What your score <em>means</em></h2>
+
+  <h3>1. Look at your "Named your brand" total.</h3>
+  <div class="if"><span class="sc">If you scored<big>0 to 3</big></span><p>ChatGPT almost never recommends you. Most customers who ask it will never hear your name.</p></div>
+  <div class="if"><span class="sc">If you scored<big>4 to 6</big></span><p>ChatGPT sometimes mentions you, but most customers who ask it will not see you.</p></div>
+  <div class="if"><span class="sc">If you scored<big>7 to 9</big></span><p>ChatGPT names you about half the time. You are on the list, but not every time.</p></div>
+  <div class="if good"><span class="sc">If you scored<big>10 to 12</big></span><p>ChatGPT recommends you most of the time. You have a few gaps left to close.</p></div>
+  <div class="if good"><span class="sc">If you scored<big>13 to 15</big></span><p>ChatGPT recommends you almost every time. Test again every month to stay there.</p></div>
+
+  <h3>2. Compare it with your "Named your competitor" total.</h3>
+  <div class="if"><span class="sc">If their score<big>is higher</big></span><p>ChatGPT recommends your competitor over you. Customers hear their name first.</p></div>
+  <div class="if good"><span class="sc">If your score<big>is higher</big></span><p>ChatGPT recommends you over your competitor.</p></div>
+
+  <h3>3. Compare it with your "Linked to your website" total.</h3>
+  <div class="if"><span class="sc">If your link score<big>is lower</big></span><p>ChatGPT knows your name, but it sends customers to other websites instead of yours.</p></div>
+
+  <div class="cta">
+    <h3>Want us to run the test <em>for you?</em></h3>
+    <p>Send us your finished score sheet, or ask us to run the test ourselves. We will show you which sources ChatGPT trusts in your category and where your brand is missing. Run the test again every month, because the answers change with every model update.</p>
+    <div class="contact">
+      <div><span class="mono">Email</span><span>hello@toggle.solutions</span></div>
+      <div><span class="mono">WhatsApp</span><span>+60 12-568 8681 (Viknesh)</span></div>
+      <div><span class="mono">Web</span><span>toggle.solutions</span></div>
+    </div>
+  </div>
+  <div class="foot"><span class="mono">toggle.solutions</span><span class="mono">03 / 03</span></div>
+</section>
+</body>
+</html>
